@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\9.0-milestone-1\\com.example.memorygame.app-mergeDebugResources-38:\\layout\\item_card.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\9.0-milestone-1\\com.example.memorygame.app-main-41:\\layout\\item_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\9.0-milestone-1\\com.example.memorygame.app-mergeDebugResources-38:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\9.0-milestone-1\\com.example.memorygame.app-main-41:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.memorygame.app-mergeDebugResources-38:/layout/item_card.xml",
+        "source": "com.example.memorygame.app-main-41:/layout/item_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\9.0-milestone-1\\com.example.memorygame.app-mergeDebugResources-38:\\layout\\fragment_game.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\9.0-milestone-1\\com.example.memorygame.app-main-41:\\layout\\fragment_game.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\9.0-milestone-1\\com.example.memorygame.app-mergeDebugResources-38:\\layout\\item_theme.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\9.0-milestone-1\\com.example.memorygame.app-main-41:\\layout\\item_theme.xml"
+    }
+]
